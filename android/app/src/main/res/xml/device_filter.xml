@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Seu módulo RFID principal -->
+    <usb-device vendor-id="6408" product-id="550" />
+    
+    <!-- Outro dispositivo detectado -->
+    <usb-device vendor-id="8200" product-id="4098" />
+</resources>
