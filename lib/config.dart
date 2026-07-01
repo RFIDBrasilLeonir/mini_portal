@@ -7,6 +7,7 @@ class Config {
 
 
   static String backend = "https://cbo.rfidfacil.com/api/v2/reader/read/4610304020331715";
+  static String keepAlive = "https://a.services.rfidbrasil.com/api/v2/event/keepalive/4610304020331715";
   static String username = "portal";
   static String pass = "RFIDBrasil";
 

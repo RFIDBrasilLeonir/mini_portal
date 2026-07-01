@@ -5,7 +5,7 @@ class AntennaModel {
 
 
 
-  final int ant = 4;
+  final int ant = 1;
   final String epc;
   late final int timestamp;
   bool isError = false;
@@ -21,7 +21,8 @@ class AntennaModel {
 
 
 AntennaModel(this.epc){
-  timestamp = DateTime.now().millisecondsSinceEpoch;
+  timestamp = DateTime.now().millisecondsSinceEpoch ~/ 1000;
+  print("time: $timestamp");
 }
 
 

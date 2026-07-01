@@ -18,10 +18,35 @@ class UpdateService {
         };
   final List<AntennaModel> send = [];
 
+  void keepAlive()async{
+   
+      Map<String, String> h = {
+          "Authorization": "Basic cG9ydGFsOlJGSURCcmFzaWw=",
+          "Content-Type": "application/json"
+        };
+    try{
+       await dio.post(
+        Config.keepAlive
+        ,
+        data: {
+          "ip_address": "movel"
+        },
+        options: Options(headers: {
+           "Authorization": "Basic cG9ydGFsOlJGSURCcmFzaWw=",
+        },contentType: Headers.formUrlEncodedContentType,
+        
+        
+        ), 
+      );
+    }on DioException catch (d, _){
+      print(d.response?.data);
+    }
 
+  }
         
 
   void update() async {
+    keepAlive();
   if (isOperating || send.isEmpty) {
     print("sem update");
     return;
