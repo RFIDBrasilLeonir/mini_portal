@@ -41,10 +41,11 @@ class ThingMagicRfidService {
       print(
         "Dispositivo: VID: ${device.vid} | PID: ${device.pid} | Produto: ${device.productName}",
       );
-      if (device.vid == 8200) {
+   if (device.vid == 1003 || device.vid == 8200) {
         tmDevice = device;
         break;
       }
+      
     }
 
     if (tmDevice == null) {

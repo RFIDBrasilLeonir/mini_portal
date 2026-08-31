@@ -5,4 +5,7 @@
     
     <!-- Outro dispositivo detectado -->
     <usb-device vendor-id="8200" product-id="4098" />
+
+
+    <usb-device vendor-id="1003" product-id="8192" />
 </resources>
